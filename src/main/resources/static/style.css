@@ -1,0 +1,42 @@
+body { background-color: #a0f0ed; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; }
+.layout { display: flex; }
+
+/* Sidebar */
+.sidebar { width: 260px; background: white; padding: 25px; position: fixed; height: 100vh; display: flex; flex-direction: column; box-shadow: 2px 0 10px rgba(0,0,0,0.1); }
+.logo-container { padding: 20px 0; text-align: center; }
+.logo { font-size: 24px; color: #00b894; text-align: center; margin-bottom: 30px; font-weight: bold; }
+
+.sidebar nav a { display: block; padding: 15px; text-decoration: none; color: #333; font-weight: bold; border-bottom: 1px solid #eee; }
+.sidebar nav a:hover { background-color: #f9f9f9; color: #00b894; }
+
+.sidebar-footer { margin-top: auto; text-align: center; padding: 20px 0; }
+.social-icons a { font-size: 24px; text-decoration: none; margin: 0 10px; }
+
+/* Main Content */
+.content { flex: 1; margin-left: 310px; padding: 40px; }
+
+/* Banner */
+.banner { background: white; padding: 30px; border-radius: 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+.img-banner { width: 280px; height: auto; }
+
+/* Grid de Ofertas */
+.grid-ofertas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; margin-bottom: 40px; }
+.oferta-item { background: white; padding: 25px; border-radius: 20px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+/* Ajuste para as imagens aparecerem nítidas e alinhadas */
+.oferta-item img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: contain; 
+    margin-bottom: 20px; 
+}
+
+.oferta-item h4 { color: #00b894; margin: 10px 0; font-size: 20px; }
+.oferta-item button { background: #00ff7f; border: none; padding: 10px 25px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+.oferta-item button:hover { background: #00e672; }
+
+/* Comparativo */
+.comparativo h3 { text-align: center; margin-bottom: 25px; color: #333; }
+.cards-container { display: flex; gap: 20px; justify-content: center; }
+.card { background: white; padding: 30px; border-radius: 20px; width: 300px; text-align: center; border-top: 8px solid #00b894; }
+.card.highlight { border-top-color: #f39c12; }

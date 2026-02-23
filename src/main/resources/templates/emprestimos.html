@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>CelinaBank - Empréstimos</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h1 class="logo">CelinaBank</h1>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/emprestimos">Empréstimos</a>
+                <a href="/cadastro">Seja nosso cliente</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h2>Empréstimo Pessoal</h2>
+            <div class="cards-container">
+                <div class="card-info">
+                    <h4>Empréstimo pessoal</h4>
+                    <p>Crédito para diversas finalidades, com pagamento facilitado.</p>
+                </div>
+                <div class="card-info">
+                    <h4>Empréstimo consignado</h4>
+                    <p>Parcelas com desconto em folha e taxas reduzidas.</p>
+                </div>
+            </div>
+
+            <section class="simulador">
+                <h3>Tipo de empréstimo: Pessoal</h3>
+                <label>Valor desejado (Opções):</label>
+                <div class="valores-opcoes">
+                    <button type="button" onclick="definirValor(5000)">5.000</button>
+                    <button type="button" onclick="definirValor(10000)">10.000</button>
+                    <button type="button" onclick="definirValor(15000)">15.000</button>
+                    <button type="button" onclick="definirValor(20000)">20.000</button>
+                </div>
+                <input type="number" id="valorDesejado" placeholder="Ou digite outro valor">
+                <label>Meses:</label>
+                <input type="number" id="meses" value="12">
+                <button class="btn-calcular" onclick="simularEmprestimo()">Calcular Parcela</button>
+                
+                <div id="resultadoParcela" class="resultado"></div>
+            </section>
+        </main>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+</html>
